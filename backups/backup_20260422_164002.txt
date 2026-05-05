@@ -1,0 +1,4 @@
+2026-04-19,Rent,50000,tfffy
+2026-04-19,food,200,taka nai
+2026-04-21,transport,120,jjcbjb
+2026-02-4,food,300,burger chessy
