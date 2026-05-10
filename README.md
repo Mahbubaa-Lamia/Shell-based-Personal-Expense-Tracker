@@ -1,86 +1,115 @@
 
 
-# 💰 Advanced Personal Expense Tracker 
+# 💰 Advanced Personal Expense Tracker
 
-A powerful terminal-based **Personal Expense Tracker** written in **Bash**. This tool helps you manage financial records while demonstrating advanced **Operating System (OS)** principles, featuring **GUI (Zenity)** integration and robust signal handling.
+A powerful terminal-based Personal Expense Tracker built with **Bash scripting**.
+This project demonstrates real-world **Operating System (OS) concepts**, including process management, file security, signal handling, and GUI integration using Zenity.
 
-## ✨ Features
+---
 
-- 📅 **Add Expenses (Hybrid GUI):** Graphical form with a calendar for date selection and **Regex-based Input Validation**.
-- 📋 **View & Table Formatting:** Professional column-aligned display of records using `awk`.
-- 🔍 **Search Engine:** Keyword-based search to filter records instantly within the file system.
-- 🗑️ **Record Management:** Specific record deletion using **Stream Editing (sed)** by line ID.
-- 🔢 **Data Sorting:** Real-time sorting feature to view expenses from highest to lowest amount.
-- 📊 **Monthly Summary:** Financial analytics and pop-up summaries calculated via `awk`.
-- ⚙️ **Process Monitoring:** Displays the unique **Process ID (PID)** of the active script execution.
-- 🛡️ **Data Security:** Automated file permissions (`chmod 600`) to ensure strict access control.
-- 📂 **Export & Logging:** Export to CSV and maintain a system `activity.log` for **OS Auditing**.
-- 💾 **Backup System:** Creates secure, timestamped backups (Restore Points) in a dedicated directory.
-- ⚡ **Signal Handling:** Implements **Trap** signals to handle `Ctrl+C` (SIGINT) for graceful termination.
+## ✨ Key Features
 
-## 📁 File Structure
+* 📅 **Add Expenses (Hybrid GUI):** Interactive form with calendar support and input validation using Regex.
+* 📋 **View & Formatting:** Clean, column-aligned display using `awk`.
+* 🔍 **Search System:** Keyword-based search for fast filtering of records.
+* 🗑️ **Record Management:** Delete specific entries using `sed` by line ID.
+* 🔢 **Sorting Feature:** Sort expenses from highest to lowest amount in real-time.
+* 📊 **Monthly Analytics:** Automatic financial summary using `awk`.
+* ⚙️ **Process Tracking:** Displays active script PID for monitoring execution.
+* 🛡️ **Security Control:** File permissions enforced using `chmod 600`.
+* 📂 **Export & Logging:** Export data to CSV and maintain system audit logs.
+* 💾 **Backup System:** Auto-generated timestamped backups for data recovery.
+* ⚡ **Signal Handling:** Graceful termination using `trap (SIGINT)` for Ctrl+C handling.
 
-- `expense-tracker.sh` – Main hybrid shell script.
-- `expenses.txt` – Secure flat-file database (Restricted Access).
-- `backups/` – Directory for system restore points.
-- `activity.log` – System audit trail tracking all actions.
-- `expenses_export.csv` – Exported CSV file for external use.
+---
+
+## 🎯 Project Impact
+
+This project simulates how real-world financial tracking systems operate at the system level.
+It demonstrates how **core OS concepts can be applied in practical software development**, combining automation, security, and user interaction in a single tool.
+
+---
 
 ## 🧠 OS Concepts Implemented
 
-| Concept | Implementation |
-| :--- | :--- |
-| **Process Management** | Tracking active **PID ($$)** and handling lifecycle events. |
-| **Signal Handling** | Using `trap` to capture **SIGINT** signals for safe exit. |
-| **File System Security** | Mandatory **chmod 600** to enforce the Principle of Least Privilege. |
-| **Stream Editing** | Using `sed -d` for targeted data removal without opening the file. |
-| **Resource Monitoring** | Real-time monitoring of file size (Storage) and record counts. |
-| **I/O Redirection** | Redirecting standard error (`2>/dev/null`) for a professional UI. |
+| Concept            | Implementation                         |
+| ------------------ | -------------------------------------- |
+| Process Management | Tracking active process using `$$`     |
+| Signal Handling    | `trap` for safe exit (SIGINT handling) |
+| File Security      | `chmod 600` for restricted access      |
+| Stream Editing     | `sed` for record deletion              |
+| Data Processing    | `awk` for analytics & formatting       |
+| I/O Redirection    | Error handling using `2>/dev/null`     |
+
+---
+
+## 📁 Project Structure
+
+```
+expense-tracker.sh      → Main Bash script  
+expenses.txt            → Secure database file  
+backups/                → Restore point backups  
+activity.log           → System activity log  
+expenses_export.csv    → Exported financial data  
+```
+
+---
 
 ## 🚀 How to Run
 
-### 🖥️ Linux/Ubuntu (Recommended)
-```bash
-# Install Zenity if not present
-sudo apt update && sudo apt install zenity -y
+### 🖥️ Linux / Ubuntu (Recommended)
 
-# Grant execution permission and run
+```bash
+sudo apt update && sudo apt install zenity -y
 chmod +x expense-tracker.sh
 ./expense-tracker.sh
 ```
 
-### 🪟 Windows (using Git Bash or WSL)
+---
+
+### 🪟 Windows (WSL / Git Bash)
+
 ```bash
 bash expense-tracker.sh
 ```
 
-## 📖 Usage Overview
-
-### ➕ Add & Validate
-- Opens a **Zenity GUI** form.
-- Validates the "Amount" field to prevent non-numeric system errors.
-
-### 🔍 Search & Sort
-- **Search:** Find specific entries by category, date, or note.
-- **Sort:** Automatically ranks your expenses to identify high-spending areas.
-
-### 🗑️ Delete & Backup
-- **Delete:** View records to get an ID, then use the Delete option to remove it via `sed`.
-- **Backup:** One-click system snapshot for data redundancy.
+---
 
 ## 📝 Data Format
-Each record is stored as: `YYYY-MM-DD,Category,Amount,Description`
+
+```
+YYYY-MM-DD,Category,Amount,Description
+```
+
+Example:
+
+```
+2026-01-10,Food,250,Lunch
+```
+
+---
 
 ## 🛠️ Requirements
-- **Bash 4+**
-- **Zenity** (Required for GUI features)
-- Unix-based environment (Ubuntu/WSL).
+
+* Bash 4+
+* Zenity (for GUI support)
+* Linux / WSL environment
+
+---
+
+## 🌍 Use Cases
+
+* Personal budget tracking
+* OS & Bash scripting learning project
+* File system security demonstration
+* Student-level system automation project
+
+---
 
 ## 🙌 Author
-Created by **Mahbubaa Lamia** to demonstrate advanced shell automation, data security, and **Operating System principles**.
 
----
-**Safe. Secure. Scripted.** 🚀
+Created by **Mahbubaa Lamia**
+To demonstrate advanced shell scripting, OS concepts, and practical system automation skills.
 
----
+💡 **Safe. Secure. System-Driven.**
 
